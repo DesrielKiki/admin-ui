@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import LabeledInput from "../Elements/LabeledInput";
 import Button from "../Elements/Button";
 
@@ -77,7 +78,7 @@ function FormSignUp() {
       </div>
       <p className="text-center text-sm text-gray-01">
         Already have an account?{" "}
-        <a className="text-primary font-bold">Sign In Here</a>
+        <Link to="/login" className="text-primary font-bold">Sign In Here</Link>
       </p>
     </>
   );
